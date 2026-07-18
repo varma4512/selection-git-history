@@ -3,7 +3,7 @@
   "displayName": "Selection History",
   "description": "Show the last N git commits that changed the selected code region.",
   "version": "0.2.0",
-  "publisher": "local",
+  "publisher": "bhavin",
   "license": "MIT",
   "scripts": {
     "package": "npx --yes @vscode/vsce package --allow-missing-repository"

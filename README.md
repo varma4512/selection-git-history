@@ -113,4 +113,4 @@ No `npm install` needed for the extension itself — it has no runtime dependenc
 
 ## 📄 License
 
-[MIT](LICENSE.txt) © 2026 ZURU
+[MIT](LICENSE.txt) © 2026 Bhavin
