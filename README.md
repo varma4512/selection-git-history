@@ -45,7 +45,8 @@ Highlight some lines — or just click inside a function — and instantly see t
 code --install-extension selection-history-0.2.0.vsix
 ```
 
-**Or via the UI** — Extensions view → `…` menu → **Install from VSIX…** → pick the `.vsix`.
+**From UI**
+- **open the vscode → click on Extensions (left side in vscode) → click on three dots icon → Install from VSIX → pick the `.vsix`.**
 
 > An "unverified publisher" warning is normal for a side-loaded extension — accept and continue.
 
