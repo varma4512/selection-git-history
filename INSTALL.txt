@@ -1,0 +1,48 @@
+Selection History — VS Code extension
+=====================================
+
+Shows the last N git commits that changed the exact code region you select.
+
+REQUIREMENTS
+------------
+- VS Code 1.75 or newer
+- git installed and on your PATH  (check: run `git --version` in a terminal)
+- The files you inspect must be inside a git repository with at least one commit
+
+INSTALL
+-------
+Option A — command line:
+    code --install-extension selection-history-0.2.0.vsix
+
+Option B — VS Code UI:
+    1. Open the Extensions view  (Ctrl+Shift+X  /  Cmd+Shift+X)
+    2. Click the "..." menu at the top-right of that panel
+    3. Choose "Install from VSIX..."
+    4. Select selection-history-0.2.0.vsix
+    5. Reload if prompted
+
+(If VS Code warns about an "unverified publisher", that's normal for a
+side-loaded extension — accept and continue.)
+
+USE
+---
+1. Open a file that lives in a git repo.
+2. Select some code, OR just click inside a function (it snaps to the whole
+   function). Multiple cursors/selections work too.
+3. Trigger it:
+     - press  Ctrl+Alt+H   (Cmd+Alt+H on Mac), or
+     - right-click -> "Show History for Selection", or
+     - Command Palette -> "Selection History: Show History for Selection"
+4. Pick how many commits to show (10 / 20 / 30 / custom).
+5. The history panel opens beside the editor. Click a commit hash to open its
+   full patch (read-only).
+
+NOTES
+-----
+- Unsaved edits shift line numbers; the extension will offer "Save & Continue".
+- Saved-but-uncommitted edits are handled automatically.
+- Lines added after the last commit have no history yet — the panel says so.
+
+UNINSTALL
+---------
+Extensions view -> find "Selection History" -> gear icon -> Uninstall.

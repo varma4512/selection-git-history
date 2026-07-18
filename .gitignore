@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# VS Code test runner
+.vscode-test/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Knowledge-graph cache (not part of the project)
+.code-review-graph/

@@ -1,0 +1,59 @@
+{
+  "name": "selection-history",
+  "displayName": "Selection History",
+  "description": "Show the last N git commits that changed the selected code region.",
+  "version": "0.2.0",
+  "publisher": "local",
+  "license": "MIT",
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package --allow-missing-repository"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": ["SCM Providers", "Other"],
+  "main": "./src/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      {
+        "command": "selectionHistory.show",
+        "title": "Show History for Selection",
+        "category": "Selection History"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "selectionHistory.show",
+        "key": "ctrl+alt+h",
+        "mac": "cmd+alt+h",
+        "when": "editorTextFocus"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "selectionHistory.show",
+          "group": "2_diff",
+          "when": "editorTextFocus"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Selection History",
+      "properties": {
+        "selectionHistory.defaultCount": {
+          "type": "number",
+          "default": 10,
+          "minimum": 1,
+          "description": "Default number of commits to show for a selected region (any positive integer)."
+        },
+        "selectionHistory.askCountEachTime": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a quick-pick to choose the commit count on each run (10/20/30/custom)."
+        }
+      }
+    }
+  }
+}
