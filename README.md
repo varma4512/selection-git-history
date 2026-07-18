@@ -38,12 +38,7 @@ Highlight some lines — or just click inside a function — and instantly see t
 
 ## 🚀 Quick start
 
-### Install
-
-**Command line**
-```bash
-code --install-extension selection-history-0.2.0.vsix
-```
+### clone the repo or just download the "selection-history-0.2.0.vsix" file.
 
 **From UI**
 - **open the vscode → click on Extensions (left side in vscode) → click on three dots icon → Install from VSIX → pick the `.vsix`.**
